@@ -3,3 +3,9 @@ name = "SigmaOS-install2"
 description = "Alternate installer (ubiquity-style)"
 version = "0.1.0"
 tier = 2
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-install"
+date = "2026-12-07"
+note = "Thin scaffold consolidated into SigmaOS-install (working installer); repo archived (reversible via unarchive)."
