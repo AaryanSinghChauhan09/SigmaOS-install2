@@ -1,6 +1,6 @@
 ---
 name: sigmaos-install2-maintenance
-description: Maintain SigmaOS-install2 (system): Alternate installer (ubiquity-style)
+description: "Maintain SigmaOS-install2 (system): Alternate installer (ubiquity-style)"
 ---
 
 # SigmaOS-install2 Maintenance & Parity Skill
