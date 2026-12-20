@@ -56,6 +56,14 @@ Architectural and reliability patterns inspired by mature open-source components
 
 - [ ] Add `#![forbid(unsafe_code)]` to the crate root and verify `cargo clippy -- -D warnings` passes.
 
+### 4.1a Debian-Edition Readiness
+
+- [ ] Clarify relationship to `SigmaOS-install` / `SigmaOS-live-installer`
+      (duplicate? successor? consolidate per fleet rules).
+- [ ] If active: align with the Debian-edition install path — d-i preseed
+      parity, `--dry-run` default, destructive-op guards, UEFI+BIOS detect.
+- [ ] Keep `COMPONENT.toml` contract truthful; run `make verify` on changes.
+
 ### 4.2 Architecture & Feature Roadmap (Package Management, Build Systems & ISO/Installer)
 
 1. Implement atomic, lockfile-guarded transactions with pre/post-transaction hooks and rollback snapshots (pacman/Nix pattern).
