@@ -45,8 +45,14 @@ Use this skill whenever modifying `SigmaOS-install2` code, tests, manifests, or 
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+- First resolve fleet identity: document whether this supersedes
+  `SigmaOS-install`/`SigmaOS-live-installer` or is a duplicate to
+  consolidate (single-responsibility rule).
+- Any installer logic must keep `--dry-run` default and
+  `--destructive`+`--confirm-disk` guards; align unattended mode with the
+  `SigmaOS-installer-config` preseed schema.
+- Debian targets: use apt/dpkg, LUKS2 option, UEFI+BIOS detection — never
+  pacman/pacstrap assumptions.
 
 ### 3.3 Build & Test Commands
 
