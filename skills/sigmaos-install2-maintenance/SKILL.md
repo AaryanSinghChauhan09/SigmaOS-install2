@@ -44,9 +44,13 @@ Use this skill whenever modifying `SigmaOS-install2` code, tests, manifests, or 
 
 ### 3.2 Component-Specific Rules
 
-### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+### Installer-Specific Rules
+- **Dry-Run Default:** Every destructive disk/package operation requires `--dry-run` planning first and explicit confirmation (`--destructive` + `--confirm-disk <DEV>` or equivalent) to execute.
+- **Preseed Parity:** Unattended-install answers must map 1:1 onto the `SigmaOS-installer-config` schema and the d-i `preseed.cfg` in `SigmaOS-ISO`; keep field names stable once shipped.
+- **Firmware Coverage:** Detect UEFI vs BIOS automatically; support both ESP and BIOS boot paths; never overwrite an existing bootloader without confirmation.
+- **Encryption:** Offer LUKS2 full-disk encryption on Debian targets; never store passphrases in config files — env/secret manager only.
+- **Package Authority:** Debian targets install via apt/dpkg only; Arch targets via pacman — never mix package managers in one code path.
+- **Recovery & Safety:** Refuse to run against the live/installer environment or mounted target disks; every failure path must exit deterministically for CI.
 
 ### 3.3 Build & Test Commands
 
