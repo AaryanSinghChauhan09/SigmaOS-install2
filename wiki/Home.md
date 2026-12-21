@@ -4,7 +4,7 @@ Alternate installer (ubiquity-style)
 
 ## Overview
 
-`SigmaOS-install2` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-install2` — Alternate installer (ubiquity-style). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
