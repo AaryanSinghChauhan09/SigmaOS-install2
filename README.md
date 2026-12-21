@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~290 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-install`
+
+Thin scaffold consolidated into SigmaOS-install (working installer); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
